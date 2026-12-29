@@ -48,6 +48,10 @@ Sıcaklık (temperature) ayarı değiştirilmedi, çünkü Google Gemini 3 ailes
 
 **Prompt injection önlemleri:** Mesaj `<mesaj>` etiketi içine alınır, `<` ve `>` karakterleri değiştirildiği için metin etiketi kapatamaz. Sistem promptu etiket içini veri olarak tanımlar.
 
+**RAG neden kullanılmadı?** Karar, mesajın kendi içeriğine ve küçük bir alan adı listesine dayanıyor. Bu liste için bir arama altyapısı yerine kurallı bir araç yeterli oldu.
+
+**Sistem promptlarının yapısı:** Her sistem promptu rol, görev, kurallar ve çıktı biçimi bölümlerinden oluşur. Karar promptunda ek olarak karar ölçütleri ve örnekler vardır. Sabit kurallar sistem promptunda, incelenecek mesaj kullanıcı içeriğinde gönderilir.
+
 ## 5. Test yöntemi
 
 - 40 Türkçe mesaj: 20 dolandırıcılık, 20 güvenli.
@@ -132,3 +136,15 @@ Arayüz Streamlit ile geliştirildi. Kararı, risk puanını, yapılacakları ve
 ## 10. Geliştirme süreci
 
 Kod, promptlar, test mesajları ve rapor taslağı hazırlanırken üretken yapay zeka aracından (Claude) yararlanıldı. Test sonuçları Gemini API'den gelen gerçek yanıtlardır; ham kayıtlar `degerlendirme/sonuclar/ham.jsonl` dosyasındadır.
+
+## Ek: Proje gereksinimlerinin karşılığı
+
+| Gereksinim | Nerede |
+|---|---|
+| Gerçek problem ve kullanım senaryosu | Bölüm 1 |
+| Uygun dil modelinin seçilmesi | Bölüm 2 |
+| En az üç Prompt Engineering tekniği | Bölüm 4: altı teknik |
+| Sistem promptlarının tasarlanması | Bölüm 4, `prompts/` |
+| Farklı senaryolarda test | Bölüm 5 ve 6, `degerlendirme/veri.json` |
+| Prompt iyileştirme ve karşılaştırma | Bölüm 7, `degerlendirme/sonuclar/ozet.md` |
+| Çalışan web uygulaması | Bölüm 8, `app.py` |
