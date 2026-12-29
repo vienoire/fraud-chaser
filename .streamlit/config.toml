@@ -1,0 +1,16 @@
+[theme]
+base = "dark"
+primaryColor = "#FFD21F"
+backgroundColor = "#131A2E"
+secondaryBackgroundColor = "#1D2742"
+textColor = "#EEF1F8"
+borderColor = "#3A476B"
+
+[server]
+enableStaticServing = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
