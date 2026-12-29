@@ -1,5 +1,8 @@
 # Dolandırıcılık Dedektifi
 
+<img width="1908" height="919" alt="image" src="https://github.com/user-attachments/assets/cd0cf2b5-cf09-4ac0-908d-e815656898ee" />
+
+
 Şüpheli SMS, WhatsApp mesajı ve e-postaları Gemini ile inceleyen web uygulaması. Mesajın dolandırıcılık olup olmadığını, hangi ifadelerin şüpheli olduğunu ve kullanıcının ne yapması gerektiğini sade Türkçe ile söyler.
 
 **Hazırlayan:** Hayat Bilici, 1306220011
